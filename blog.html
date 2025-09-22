@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Milmar Cafe Bar - Zarautz</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header transparent" id="header">
+        <div class="header-content">
+            <a href="#" class="logo" onclick="showPage('home')">Milmar Cafe Bar</a>
+            <nav class="nav">
+                <a href="/index.html" data-translate="nav.home">Inicio</a>
+                <a href="/carta.html" data-translate="nav.menu">Carta</a>
+                <a href="/contacto.html" data-translate="nav.contact">Contacto</a>
+                <a href="/blog.html" data-translate="nav.blog">Blog</a>
+                <a href="/galeria.html" data-translate="nav.gallery">Galería</a>
+                <a href="/nosotros.html" data-translate="nav.about">Nosotros</a>
+                <div class="language-selector">
+                    <button class="lang-btn active" onclick="changeLanguage('es')">ES</button>
+                    <button class="lang-btn" onclick="changeLanguage('en')">EN</button>
+                    <button class="lang-btn" onclick="changeLanguage('fr')">FR</button>
+                    <button class="lang-btn" onclick="changeLanguage('eus')">EUS</button>
+                </div>
+            </nav>
+            <div class="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Home Page -->
+    <div id="home" class="page active">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-carousel">
+                <div class="hero-slide active" style="background-image: url('./imagenes/coffee-1869772_1280.jpg'); background-size: cover; background-position: center;">
+                    <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); color: white; font-size: 4rem;">
+                        <!-- <i class="fas fa-coffee"></i> -->
+                    </div>
+                </div>
+                <div class="hero-slide" style="background-image: url('./imagenes/food-7006591_1280.jpg'); background-size: cover; background-position: center;">
+                    <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); color: white; font-size: 4rem;">
+                        <!-- <i class="fas fa-utensils"></i> -->
+                    </div>
+                </div>
+                <div class="hero-slide" style="background-image: url('./imagenes/paisaje-de-zarautz-4bba44c9-3de5-40f7-899b-2b9e18bbf7ac.jpg'); background-size: cover; background-position: center;">
+                    <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); color: white; font-size: 4rem;">
+                       <!--  <i class="fas fa-waves"></i> -->
+                    </div>
+                </div>
+                <div class="hero-slide" style="background-image: url('./imagenes/clock-4715849_1280.jpg'); background-size: cover; background-position: center;">
+                    <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); color: white; font-size: 4rem;">
+                        <!-- <i class="fas fa-seedling"></i> -->
+                    </div>
+                </div>
+                <div class="hero-slide" style="background-image: url('./imagenes/palacio-narros-Zarautz-qué-ver-y-hacer-1024x768.jpg'); background-size: cover; background-position: center;">
+                    <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); color: white; font-size: 4rem;">
+                        <!-- <i class="fas fa-sun"></i> -->
+                    </div>
+                </div>
+            </div>
+            <div class="hero-content">
+                <h1 data-translate="hero.title">Bienvenidos a Milmar</h1>
+                <p data-translate="hero.subtitle">Café, comida y buenas vibraciones junto al mar en Zarautz</p>
+                <div class="cta-buttons">
+                    <a href="/carta.html" class="btn btn-primary" data-translate="hero.menu">Ver Carta</a>
+                    <a href="/contacto.html" class="btn btn-secondary" data-translate="hero.contact">Reservar Mesa</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Introduction Section -->
+        <section class="section main-content">
+            <div class="fade-in">
+                <h2 data-translate="intro.title">Experiencia Única en Zarautz</h2>
+                <p style="text-align: center; font-size: 1.2rem; max-width: 800px; margin: 0 auto; line-height: 1.8;">
+                    <span data-translate="intro.text">En Milmar Cafe Bar, combinamos la pasión por el buen café con la frescura del mar. Ubicados en el corazón de Zarautz, ofrecemos una experiencia gastronómica única con productos locales y ambiente relajado que refleja el espíritu surfero de nuestra costa.</span>
+                </p>
+            </div>
+        </section>
+    </div>
+
+    <!-- Blog Page -->
+    <div id="blog" class="page">
+        <section class="section main-content" style="margin-top: 120px;">
+            <h2 data-translate="blog.title">Noticias y Eventos</h2>
+
+            <article class="blog-post">
+                <h3 data-translate="blog.post1.title">Nueva Temporada: Productos Frescos de Primavera</h3>
+                <div class="blog-post-meta">
+                    <i class="fas fa-calendar-alt"></i> 8 de septiembre, 2025
+                </div>
+                <div class="blog-post-content">
+                    <p data-translate="blog.post1.content">¡La primavera ha llegado a Milmar! Estamos emocionados de presentar nuestra nueva selección de productos frescos de temporada. Desde espárragos locales hasta fresas de Aranjuez, cada plato refleja lo mejor de la estación. Ven a probar nuestros nuevos bowls primaverales y ensaladas frescas que capturan la esencia de esta época del año.</p>
+                </div>
+                <div class="comments-section">
+                    <h4 data-translate="blog.comments.title">Comentarios</h4>
+                    <form>
+                        <div class="form-group">
+                            <label data-translate="blog.comments.email">Tu email:</label>
+                            <input type="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label data-translate="blog.comments.comment">Tu comentario:</label>
+                            <textarea placeholder="Comparte tu opinión..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" data-translate="blog.comments.submit">Enviar Comentario</button>
+                    </form>
+                </div>
+            </article>
+
+            <article class="blog-post">
+                <h3 data-translate="blog.post2.title">Noches de Jazz en Milmar</h3>
+                <div class="blog-post-meta">
+                    <i class="fas fa-calendar-alt"></i> 5 de septiembre, 2025
+                </div>
+                <div class="blog-post-content">
+                    <p data-translate="blog.post2.content">Todos los viernes de este mes, Milmar se transforma en un íntimo club de jazz. A partir de las 20:00h, músicos locales llenarán nuestro espacio con melodías suaves que complementan perfectamente nuestros cocktails artesanales. Una experiencia única que combina buena música, excelentes bebidas y las vistas al mar de Zarautz.</p>
+                </div>
+                <div class="comments-section">
+                    <h4 data-translate="blog.comments.title">Comentarios</h4>
+                    <form>
+                        <div class="form-group">
+                            <label data-translate="blog.comments.email">Tu email:</label>
+                            <input type="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label data-translate="blog.comments.comment">Tu comentario:</label>
+                            <textarea placeholder="Comparte tu opinión..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" data-translate="blog.comments.submit">Enviar Comentario</button>
+                    </form>
+                </div>
+            </article>
+
+            <article class="blog-post">
+                <h3 data-translate="blog.post3.title">Nuevos Cafés de Especialidad</h3>
+                <div class="blog-post-meta">
+                    <i class="fas fa-calendar-alt"></i> 1 de septiembre, 2025
+                </div>
+                <div class="blog-post-content">
+                    <p data-translate="blog.post3.content">Hemos ampliado nuestra carta de cafés con nuevas variedades de tueste artesanal. Trabajamos directamente con productores de Centroamérica para traerte los granos más frescos y sabrosos. Nuestro barista especializado estará encantado de recomendarte el método de extracción perfecto para cada origen. ¡Descubre tu nuevo café favorito en Milmar!</p>
+                </div>
+                <div class="comments-section">
+                    <h4 data-translate="blog.comments.title">Comentarios</h4>
+                    <form>
+                        <div class="form-group">
+                            <label data-translate="blog.comments.email">Tu email:</label>
+                            <input type="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label data-translate="blog.comments.comment">Tu comentario:</label>
+                            <textarea placeholder="Comparte tu opinión..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" data-translate="blog.comments.submit">Enviar Comentario</button>
+                    </form>
+                </div>
+            </article>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="newsletter-signup">
+                <h3 data-translate="newsletter.title">Suscríbete para ofertas y noticias</h3>
+                <form class="newsletter-form">
+                    <input type="text" placeholder="Tu nombre" data-translate="newsletter.name">
+                    <input type="email" placeholder="Tu email" data-translate="newsletter.email">
+                    <button type="submit" data-translate="newsletter.subscribe">Suscribir</button>
+                </form>
+            </div>
+            <p>&copy; 2025 Milmar Cafe Bar. <span data-translate="footer.rights">Todos los derechos reservados.</span></p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
+            
