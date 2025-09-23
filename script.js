@@ -46,13 +46,9 @@
         }
 
         // ---------------------------
-        // Cambiar página
+        // Navegación entre páginas (ya no necesaria con enlaces directos)
         // ---------------------------
-        function showPage(pageId) {
-            document.querySelectorAll('.page').forEach(page => page.classList.remove('active'));
-            document.getElementById(pageId).classList.add('active');
-            window.scrollTo(0, 0);
-        }
+        // Función eliminada: showPage() - ahora se usa navegación directa con enlaces HTML
 
         // ---------------------------
         // Secciones del menú

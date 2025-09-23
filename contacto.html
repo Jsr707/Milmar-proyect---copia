@@ -11,19 +11,19 @@
     <!-- Header -->
     <header class="header transparent" id="header">
         <div class="header-content">
-            <a href="#" class="logo" onclick="showPage('home')">Milmar Cafe Bar</a>
+            <a href="index.html" class="logo">Milmar Cafe Bar</a>
             <nav class="nav">
-                <a href="/index.html" data-translate="nav.home">Inicio</a>
-                <a href="/carta.html" data-translate="nav.menu">Carta</a>
-                <a href="/contacto.html" data-translate="nav.contact">Contacto</a>
-                <a href="/blog.html" data-translate="nav.blog">Blog</a>
-                <a href="/galeria.html" data-translate="nav.gallery">Galería</a>
-                <a href="/nosotros.html" data-translate="nav.about">Nosotros</a>
+                <a href="index.html" data-translate="nav.home">Inicio</a>
+                <a href="carta.html" data-translate="nav.menu">Carta</a>
+                <a href="contacto.html" data-translate="nav.contact">Contacto</a>
+                <a href="blog.html" data-translate="nav.blog">Blog</a>
+                <a href="galeria.html" data-translate="nav.gallery">Galería</a>
+                <a href="nosotros.html" data-translate="nav.about">Nosotros</a>
                 <div class="language-selector">
                     <button class="lang-btn active" onclick="changeLanguage('es')">ES</button>
                     <button class="lang-btn" onclick="changeLanguage('en')">EN</button>
                     <button class="lang-btn" onclick="changeLanguage('fr')">FR</button>
-                    <button class="lang-btn" onclick="changeLanguage('eus')">EUS</button>
+                    <button class="lang-btn" onclick="changeLanguage('eu')">EU</button>
                 </div>
             </nav>
             <div class="mobile-menu">
@@ -34,147 +34,135 @@
         </div>
     </header>
 
-    <!-- Home Page -->
-    <div id="home" class="page active">
-        <!-- Hero Section -->
-        <section class="hero">
-            <div class="hero-carousel">
-                <div class="hero-slide active" style="background-image: url('./imagenes/coffee-1869772_1280.jpg'); background-size: cover; background-position: center;">
-                    <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); color: white; font-size: 4rem;">
-                        <!-- <i class="fas fa-coffee"></i> -->
-                    </div>
-                </div>
-                <div class="hero-slide" style="background-image: url('./imagenes/food-7006591_1280.jpg'); background-size: cover; background-position: center;">
-                    <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); color: white; font-size: 4rem;">
-                        <!-- <i class="fas fa-utensils"></i> -->
-                    </div>
-                </div>
-                <div class="hero-slide" style="background-image: url('./imagenes/paisaje-de-zarautz-4bba44c9-3de5-40f7-899b-2b9e18bbf7ac.jpg'); background-size: cover; background-position: center;">
-                    <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); color: white; font-size: 4rem;">
-                       <!--  <i class="fas fa-waves"></i> -->
-                    </div>
-                </div>
-                <div class="hero-slide" style="background-image: url('./imagenes/clock-4715849_1280.jpg'); background-size: cover; background-position: center;">
-                    <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); color: white; font-size: 4rem;">
-                        <!-- <i class="fas fa-seedling"></i> -->
-                    </div>
-                </div>
-                <div class="hero-slide" style="background-image: url('./imagenes/palacio-narros-Zarautz-qué-ver-y-hacer-1024x768.jpg'); background-size: cover; background-position: center;">
-                    <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); color: white; font-size: 4rem;">
-                        <!-- <i class="fas fa-sun"></i> -->
-                    </div>
-                </div>
-            </div>
-            <div class="hero-content">
-                <h1 data-translate="hero.title">Bienvenidos a Milmar</h1>
-                <p data-translate="hero.subtitle">Café, comida y buenas vibraciones junto al mar en Zarautz</p>
-                <div class="cta-buttons">
-                    <a href="/carta.html" class="btn btn-primary" data-translate="hero.menu">Ver Carta</a>
-                    <a href="/contacto.html" class="btn btn-secondary" data-translate="hero.contact">Reservar Mesa</a>
-                </div>
-            </div>
-        </section>
-
-        <!-- Introduction Section -->
-        <section class="section main-content">
-            <div class="fade-in">
-                <h2 data-translate="intro.title">Experiencia Única en Zarautz</h2>
-                <p style="text-align: center; font-size: 1.2rem; max-width: 800px; margin: 0 auto; line-height: 1.8;">
-                    <span data-translate="intro.text">En Milmar Cafe Bar, combinamos la pasión por el buen café con la frescura del mar. Ubicados en el corazón de Zarautz, ofrecemos una experiencia gastronómica única con productos locales y ambiente relajado que refleja el espíritu surfero de nuestra costa.</span>
-                </p>
-            </div>
-        </section>
-    </div>
-
     <!-- Contact Page -->
-    <div id="contact" class="page">
-        <section class="section main-content" style="margin-top: 120px;">
-            <h2 data-translate="contact.title">¡Contacta con Nosotros!</h2>
-            
-            <div class="contact-section">
-                <div class="contact-info">
-                    <h3 data-translate="contact.info.title">Información de Contacto</h3>
-                    <p><i class="fas fa-map-marker-alt"></i> <strong data-translate="contact.info.address">Dirección:</strong><br>
-                    Calle de la Playa, 15<br>
-                    20800 Zarautz, Gipuzkoa</p>
-                    
-                    <p><i class="fas fa-phone"></i> <strong data-translate="contact.info.phone">Teléfono:</strong><br>
-                    +34 943 123 456</p>
-                    
-                    <p><i class="fas fa-envelope"></i> <strong data-translate="contact.info.email">Email:</strong><br>
-                    info@milmarcafebar.com</p>
+    <div id="contact" class="page active">
+        <!-- Hero Section Compacta -->
+        <section class="contact-hero">
+            <div class="contact-hero-content">
+                <h1 data-translate="contact.title">¡Contacta con Nosotros!</h1>
+                <p data-translate="contact.subtitle">Estamos aquí para hacer tu experiencia perfecta</p>
+            </div>
+        </section>
 
-                    <h3 data-translate="contact.hours.title">Horarios</h3>
-                    <p><strong data-translate="contact.hours.weekdays">Lunes - Viernes:</strong> 8:00 - 22:00</p>
-                    <p><strong data-translate="contact.hours.weekends">Sábados - Domingos:</strong> 9:00 - 23:00</p>
+        <!-- Información de Contacto y Formulario -->
+        <section class="contact-main">
+            <div class="contact-container">
+                <!-- Información de Contacto -->
+                <div class="contact-info-card">
+                    <div class="contact-info-section">
+                        <h3><i class="fas fa-map-marker-alt"></i> <span data-translate="contact.info.title">Encuéntranos</span></h3>
+                        <p>Calle de la Playa, 15<br>20800 Zarautz, Gipuzkoa</p>
+                    </div>
+                    
+                    <div class="contact-info-section">
+                        <h3><i class="fas fa-clock"></i> <span data-translate="contact.hours.title">Horarios</span></h3>
+                        <div class="hours-grid">
+                            <div class="hours-item">
+                                <span class="day" data-translate="contact.hours.weekdays">Lun - Vie</span>
+                                <span class="time">8:00 - 22:00</span>
+                            </div>
+                            <div class="hours-item">
+                                <span class="day" data-translate="contact.hours.weekends">Sáb - Dom</span>
+                                <span class="time">9:00 - 23:00</span>
+                            </div>
+                        </div>
+                    </div>
 
-                    <div class="social-links">
-                        <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
-                        <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
-                        <a href="#" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    <div class="contact-info-section">
+                        <h3><i class="fas fa-phone"></i> <span>Contacto Directo</span></h3>
+                        <div class="contact-methods">
+                            <a href="tel:+34943123456" class="contact-method">
+                                <i class="fas fa-phone"></i>
+                                <span>+34 943 123 456</span>
+                            </a>
+                            <a href="mailto:info@milmarcafebar.com" class="contact-method">
+                                <i class="fas fa-envelope"></i>
+                                <span>info@milmarcafebar.com</span>
+                            </a>
+                            <a href="https://wa.me/34943123456" class="contact-method" target="_blank">
+                                <i class="fab fa-whatsapp"></i>
+                                <span>WhatsApp</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-section">
+                        <h3><i class="fas fa-share-alt"></i> Síguenos</h3>
+                        <div class="social-links">
+                            <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
+                            <a href="#" title="TikTok"><i class="fab fa-tiktok"></i></a>
+                            <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        </div>
                     </div>
                 </div>
 
-            <div class="reservation-form">
-                <h3 data-translate="contact.reservation.title">Reservar Mesa</h3>
-                <form action="send_mail.php" method="POST">
-                    <div class="form-group">
-                        <label data-translate="contact.form.name">Nombre:</label>
-                        <input type="text" name="nombre" required>
-                    </div>
-                    <div class="form-group">
-                        <label data-translate="contact.form.email">Email:</label>
-                        <input type="email" name="email" required>
-                    </div>
-                    <div class="form-group">
-                        <label data-translate="contact.form.persons">Número de Personas:</label>
-                        <select name="personas" required>
-                            <option value="">Seleccionar...</option>
-                            <option value="1">1 persona</option>
-                            <option value="2">2 personas</option>
-                            <option value="3">3 personas</option>
-                            <option value="4">4 personas</option>
-                            <option value="5">5 personas</option>
-                            <option value="6+">6+ personas</option>
-                        </select>
-                    </div>
-                    <div class="form-group">
-                        <label data-translate="contact.form.date">Fecha:</label>
-                        <input type="date" name="fecha" required>
-                    </div>
-                    <div class="form-group">
-                        <label data-translate="contact.form.time">Hora:</label>
-                        <select name="hora" required>
-                            <option value="">Seleccionar hora...</option>
-                            <option value="09:30">09:30</option>
-                            <option value="10:00">10:00</option>
-                            <option value="10:30">10:30</option>
-                            <option value="11:00">11:00</option>
-                            <option value="11:30">11:30</option>
-                            <option value="12:00">12:00</option>
-                            <option value="12:30">12:30</option>
-                            <option value="13:00">13:00</option>
-                            <option value="13:30">13:30</option>
-                            <option value="14:00">14:00</option>
-                            <option value="14:30">14:30</option>
-                            <option value="15:00">15:00</option>
-                            <option value="19:00">19:00</option>
-                            <option value="19:30">19:30</option>
-                            <option value="20:00">20:00</option>
-                            <option value="20:30">20:30</option>
-                            <option value="21:00">21:00</option>
-                        </select>
-                    </div>
-                    <div class="form-group">
-                        <label data-translate="contact.form.comments">Comentarios (Alergias/Peticiones Especiales):</label>
-                        <textarea name="comentarios" placeholder="Cuéntanos si tienes alguna alergia alimentaria o petición especial..."></textarea>
-                    </div>
-                    <button type="submit" class="btn btn-primary" data-translate="contact.form.submit">Enviar Reserva</button>
-                </form>
-            </div>
+                <!-- Formulario de Reserva -->
+                <div class="reservation-card">
+                    <h3 data-translate="contact.reservation.title">Reservar Mesa</h3>
+                    <p class="reservation-subtitle">Asegura tu mesa y vive la experiencia Milmar</p>
+                    
+                    <form action="send_mail.php" method="POST" class="reservation-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label data-translate="contact.form.name">Nombre</label>
+                                <input type="text" name="nombre" placeholder="Tu nombre completo" required>
+                            </div>
+                            <div class="form-group">
+                                <label data-translate="contact.form.email">Email</label>
+                                <input type="email" name="email" placeholder="tu@email.com" required>
+                            </div>
+                        </div>
 
-            </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label data-translate="contact.form.persons">Personas</label>
+                                <select name="personas" required>
+                                    <option value="">¿Cuántos sois?</option>
+                                    <option value="1">1 persona</option>
+                                    <option value="2">2 personas</option>
+                                    <option value="3">3 personas</option>
+                                    <option value="4">4 personas</option>
+                                    <option value="5">5 personas</option>
+                                    <option value="6+">6+ personas</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label data-translate="contact.form.date">Fecha</label>
+                                <input type="date" name="fecha" required>
+                            </div>
+                        </div>
 
+                        <div class="form-group">
+                            <label data-translate="contact.form.time">Hora preferida</label>
+                            <div class="time-slots">
+                                <input type="radio" id="breakfast" name="hora" value="09:30">
+                                <label for="breakfast" class="time-slot">Desayuno<br><small>09:30-11:30</small></label>
+                                
+                                <input type="radio" id="brunch" name="hora" value="12:00">
+                                <label for="brunch" class="time-slot">Brunch<br><small>12:00-15:00</small></label>
+                                
+                                <input type="radio" id="dinner" name="hora" value="19:30">
+                                <label for="dinner" class="time-slot">Cena<br><small>19:30-21:30</small></label>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label data-translate="contact.form.comments">Mensaje (opcional)</label>
+                            <textarea name="comentarios" placeholder="Alergias, celebraciones especiales o cualquier petición..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-large">
+                            <i class="fas fa-calendar-check"></i>
+                            <span data-translate="contact.form.submit">Confirmar Reserva</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mapa -->
+        <section class="map-section">
             <div class="map-container">
                 <iframe
                     src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d169.38906644308458!2d-2.176011816614332!3d43.28679374628142!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd51c9c529c5c429%3A0x9dcb4082bc85eded!2sMilMar%20Caf%C3%A9%20Bar!5e0!3m2!1ses!2ses!4v1694970101234"
@@ -184,88 +172,12 @@
                     allowfullscreen=""
                     loading="lazy"
                     referrerpolicy="no-referrer-when-downgrade">
-                   
                 </iframe>
+                <div class="map-overlay">
+                    <h4>Milmar Cafe Bar</h4>
+                    <p>Zarautz, Gipuzkoa</p>
+                </div>
             </div>
-        </section>
-    </div>
-
-    <!-- Blog Page -->
-    <div id="blog" class="page">
-        <section class="section main-content" style="margin-top: 120px;">
-            <h2 data-translate="blog.title">Noticias y Eventos</h2>
-
-            <article class="blog-post">
-                <h3 data-translate="blog.post1.title">Nueva Temporada: Productos Frescos de Primavera</h3>
-                <div class="blog-post-meta">
-                    <i class="fas fa-calendar-alt"></i> 8 de septiembre, 2025
-                </div>
-                <div class="blog-post-content">
-                    <p data-translate="blog.post1.content">¡La primavera ha llegado a Milmar! Estamos emocionados de presentar nuestra nueva selección de productos frescos de temporada. Desde espárragos locales hasta fresas de Aranjuez, cada plato refleja lo mejor de la estación. Ven a probar nuestros nuevos bowls primaverales y ensaladas frescas que capturan la esencia de esta época del año.</p>
-                </div>
-                <div class="comments-section">
-                    <h4 data-translate="blog.comments.title">Comentarios</h4>
-                    <form>
-                        <div class="form-group">
-                            <label data-translate="blog.comments.email">Tu email:</label>
-                            <input type="email" required>
-                        </div>
-                        <div class="form-group">
-                            <label data-translate="blog.comments.comment">Tu comentario:</label>
-                            <textarea placeholder="Comparte tu opinión..." required></textarea>
-                        </div>
-                        <button type="submit" class="btn btn-primary" data-translate="blog.comments.submit">Enviar Comentario</button>
-                    </form>
-                </div>
-            </article>
-
-            <article class="blog-post">
-                <h3 data-translate="blog.post2.title">Noches de Jazz en Milmar</h3>
-                <div class="blog-post-meta">
-                    <i class="fas fa-calendar-alt"></i> 5 de septiembre, 2025
-                </div>
-                <div class="blog-post-content">
-                    <p data-translate="blog.post2.content">Todos los viernes de este mes, Milmar se transforma en un íntimo club de jazz. A partir de las 20:00h, músicos locales llenarán nuestro espacio con melodías suaves que complementan perfectamente nuestros cocktails artesanales. Una experiencia única que combina buena música, excelentes bebidas y las vistas al mar de Zarautz.</p>
-                </div>
-                <div class="comments-section">
-                    <h4 data-translate="blog.comments.title">Comentarios</h4>
-                    <form>
-                        <div class="form-group">
-                            <label data-translate="blog.comments.email">Tu email:</label>
-                            <input type="email" required>
-                        </div>
-                        <div class="form-group">
-                            <label data-translate="blog.comments.comment">Tu comentario:</label>
-                            <textarea placeholder="Comparte tu opinión..." required></textarea>
-                        </div>
-                        <button type="submit" class="btn btn-primary" data-translate="blog.comments.submit">Enviar Comentario</button>
-                    </form>
-                </div>
-            </article>
-
-            <article class="blog-post">
-                <h3 data-translate="blog.post3.title">Nuevos Cafés de Especialidad</h3>
-                <div class="blog-post-meta">
-                    <i class="fas fa-calendar-alt"></i> 1 de septiembre, 2025
-                </div>
-                <div class="blog-post-content">
-                    <p data-translate="blog.post3.content">Hemos ampliado nuestra carta de cafés con nuevas variedades de tueste artesanal. Trabajamos directamente con productores de Centroamérica para traerte los granos más frescos y sabrosos. Nuestro barista especializado estará encantado de recomendarte el método de extracción perfecto para cada origen. ¡Descubre tu nuevo café favorito en Milmar!</p>
-                </div>
-                <div class="comments-section">
-                    <h4 data-translate="blog.comments.title">Comentarios</h4>
-                    <form>
-                        <div class="form-group">
-                            <label data-translate="blog.comments.email">Tu email:</label>
-                            <input type="email" required>
-                        </div>
-                        <div class="form-group">
-                            <label data-translate="blog.comments.comment">Tu comentario:</label>
-                            <textarea placeholder="Comparte tu opinión..." required></textarea>
-                        </div>
-                        <button type="submit" class="btn btn-primary" data-translate="blog.comments.submit">Enviar Comentario</button>
-                    </form>
-                </div>
-            </article>
         </section>
     </div>
 
